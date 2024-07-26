@@ -17,7 +17,7 @@ There are two types of configuration files:
 
 Typically these will all be placed in a single directory: 
 ```
-experiment
+experiment/
 |-resource_management.json  
 |-resource_management.sch  
 |-system_monitoring.json  
@@ -25,9 +25,7 @@ experiment
 |-tracking.json  
 |-tracking.sch
 ```
-The directory `experiment` will be used as the `experiment.path` option in the main configuration file.
-
-
+The directory `experiment/` will be used as the `experiment.path` option in the [main configuration file](https://github.com/dicelab-rhul/matbii/wiki/Configuration).
 
 ### State files
 
@@ -99,17 +97,19 @@ pump_fuel("ba", 20) @ [0.1]:*
 pump_fuel("ab", 20) @ [0.1]:*
 ```
 
+That is all for task configuration! The next sections are for people who want to implement their own entry points into matbii, implement new tasks or otherwise extend the package.
 
-  
+## Multi-task Environments
 
+Once task configurations have been set up, a task can be added to an environment. If you run matbii with `python -m matbii` this will happen automatically. 
 
+### Enabling and disabling tasks
 
+Tasks can be at enabled/disabled at runtime by agents using the actions: `EnableTask` or `DisableTask` or this can be done manually by calling `ambient.enable_task()` or `ambient.disable_task()`.
 
+## Implementing a new task from scratch
 
-
-
-
-
+For details on implementing a new task, consult the [icua wiki](https://github.com/dicelab-rhul/icua2/wiki). Take inspiration from the way that the currently tasks have been implemented!
 
 
 
