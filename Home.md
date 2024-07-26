@@ -9,7 +9,7 @@ python -m matbii -c <CONFIG FILE> -<OTHER OPTIONS>
 
 This is the simplest and quickest way to get started, but it will limit the configuration of the system. If you want to run more complex human-attention experiments (or otherwise) this will require coding (to varying degrees). That said, we have developed this version of matbii to be as configurable as possible without requiring coding knowledge. To get started with configuration with this simple install see here.
 
-NOTE: Windows users may require an additional manual install on first time step to avoid the following error: TODO, see FAQ for details.
+**NOTE:** Windows users may require an additional manual install on first time step to avoid the following error: TODO, see FAQ for details.
 
 ## Local install
 
@@ -27,9 +27,13 @@ pip install -e ./matbii
 
 This will install all required dependencies. 
 
+## Command line options
+
+The most important argument that matbii will receive is the `-c` argument which specifies the path of the main configuration file. This option and others are discussed in detail [here](https://github.com/dicelab-rhul/matbii/wiki/Configuration).
+
 ## Running with `__main__.py` 
 
-The `__main__.py` file is the entry point of matbii, it contains lots of interesting code that will be relevant to you if you want to adapt matbii for your own purposes.
+The [`__main__.py`](https://github.com/dicelab-rhul/matbii/blob/main/matbii/__main__.py) file is the entry point of matbii (when using `python -m matbii`). It contains lots of interesting code that will be relevant to you if you want to adapt matbii for your own purposes.
 
 What do we mean by "adapt matbii"? 
 - implement your own guidance strategy in an `Agent`, see [here](https://github.com/dicelab-rhul/matbii/wiki/Guidance).
