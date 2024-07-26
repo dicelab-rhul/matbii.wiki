@@ -29,7 +29,7 @@ The directory `experiment/` will be used as the `experiment.path` option in the 
 
 ### State files
 
-State files contain values that determine the starting values of the task and influence how the task is displayed in the UI.
+State files contain values that determine the starting state of the task and influence how the task is displayed in the UI.
 
 See the following for a full list of options for each task: [tracking](https://github.com/dicelab-rhul/matbii/blob/main/docs/tracking_config.md), [system monitoring](https://github.com/dicelab-rhul/matbii/blob/main/docs/system_monitoring_config.md), [resource management](https://github.com/dicelab-rhul/matbii/blob/main/docs/resource_management_config.md).
 
