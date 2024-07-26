@@ -29,13 +29,15 @@ This will install all required dependencies.
 
 ## Running with `__main__.py` 
 
-The `__main__.py` file entry point of matbii, it contains lots of interesting code that will be relevant to you if you want to adapt matbii for your own purposes.
+The `__main__.py` file is the entry point of matbii, it contains lots of interesting code that will be relevant to you if you want to adapt matbii for your own purposes.
 
 What do we mean by "adapt matbii"? 
 - implement your own guidance strategy in an `Agent`, see [here](https://github.com/dicelab-rhul/matbii/wiki/Guidance).
 - implement your own tasks or extending/modifying the existing tasks, see [here](https://github.com/dicelab-rhul/matbii/wiki/Tasks).
+- make use of new devices (e.g. EEG), see eyetracking](https://github.com/dicelab-rhul/matbii/wiki/Eyetracking) for inspiration.
+- add configuration options
 
-## Next Step
+# Next step
 
 Get familiar with configuring matbii for your experiments, see [configuration](https://github.com/dicelab-rhul/matbii/wiki/Configuration) and [tasks](https://github.com/dicelab-rhul/matbii/wiki/Tasks).
 
