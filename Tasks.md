@@ -73,14 +73,14 @@ perturb_slider(4) @ [uniform(5,6)]:*
 ####  Resource Management Task Schedule ####
 
 # these determine pump failures, fail for 2 seconds after between 3 and 10 seconds (and repeat)
-# toggle_pump_failure("fd") @ [uniform(3,10), 2]:*
-# toggle_pump_failure("fb") @ [uniform(3,10), 2]:*
-# toggle_pump_failure("db") @ [uniform(3,10), 2]:*
-# toggle_pump_failure("ec") @ [uniform(3,10), 2]:*
-# toggle_pump_failure("ea") @ [uniform(3,10), 2]:*
-# toggle_pump_failure("ca") @ [uniform(3,10), 2]:*
-# toggle_pump_failure("ba") @ [uniform(3,10), 2]:*
-# toggle_pump_failure("ab") @ [uniform(3,10), 2]:*
+toggle_pump_failure("fd") @ [uniform(3,10), 2]:*
+toggle_pump_failure("fb") @ [uniform(3,10), 2]:*
+toggle_pump_failure("db") @ [uniform(3,10), 2]:*
+toggle_pump_failure("ec") @ [uniform(3,10), 2]:*
+toggle_pump_failure("ea") @ [uniform(3,10), 2]:*
+toggle_pump_failure("ca") @ [uniform(3,10), 2]:*
+toggle_pump_failure("ba") @ [uniform(3,10), 2]:*
+toggle_pump_failure("ab") @ [uniform(3,10), 2]:*
 
 # these determine the burning of fuel in the two main tanks
 burn_fuel("a", 10) @ [0.1]:*
