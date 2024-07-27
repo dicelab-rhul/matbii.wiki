@@ -10,9 +10,25 @@ Eye tracking can be configured via the [main configuration file](https://github.
 - `moving_average_n (int)`: The window size to used to smooth eyetracking coordinates. Defaults to: `5`.
 - `velocity_threshold (float)`: The threshold on gaze velocity which will determine saccades/fixations. This is defined in screen space, where the screen coordinates are normalised in the range [0,1]. **IMPORTANT NOTE:** different monitor sizes may require different values, unfortunately this is difficult to standardise without access to data on the gaze angle (which would be monitor size independent). Defaults to: `0.5`.
 
-## Finding your eye tracker URI
+
+## Calibration
+
+`matbii` does not currently support calibrating eye trackers as part of the task, this should be done via tools provided by your eyetracker manufacturer. 
 
 ### Tobii
+
+Tobii eye trackers can be calibrated using [tobii eye tracker manager](https://connect.tobii.com/s/etm-downloads?). This is also where you will find your eyetracker URI (see [section below](#finding-your-eye-tracker-uri)).
+
+
+## Finding your eye tracker URI
+
+The URI is used by `matbii` to locate and connect to your eye tracker device. w
+
+### Tobii
+
+
+
+
 
 TODO take some screen shots!
 
