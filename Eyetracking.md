@@ -26,7 +26,8 @@ The URI is used by `matbii` to locate and connect to your eye tracker device. w
 
 ### Tobii
 
-[[images/tobii-eyetracker-manager-missing.png]]
+[[images/tobii-eyetracker-manager-uri.png]]
+[[images/tobii-eyetracker-manager-uri-find.png]]
 
 
 
