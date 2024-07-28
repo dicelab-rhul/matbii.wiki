@@ -15,30 +15,31 @@ Eye tracking can be configured via the [main configuration file](https://github.
 
 `matbii` does not currently support calibrating eye trackers as part of the task, this should be done via tools provided by your eyetracker manufacturer. 
 
-### Tobii
+-----------------------
 
-Tobii eye trackers can be calibrated using [tobii eye tracker manager](https://connect.tobii.com/s/etm-downloads?). This is also where you will find your eyetracker URI (see [section below](#finding-your-eye-tracker-uri)).
+#### Tobii
 
+Tobii eye trackers can be calibrated using [tobii eye tracker manager](https://connect.tobii.com/s/etm-downloads?). This is also where you will find your eyetracker URI (see [section below](#tobii-1)).
+
+-----------------------
 
 ## Finding your eye tracker URI
 
-The URI is used by `matbii` to locate and connect to your eye tracker device. w
+The URI is used by `matbii` to locate and connect to your eye tracker device, see guides below to find it.
 
-### Tobii
+-----------------------
 
-[[images/tobii-eyetracker-manager-missing.png]]
-[[images/tobii-eyetracker-manager-uri.png]]
-[[images/tobii-eyetracker-manager-uri-find.png]]
+#### Tobii
+Tobii eye tracker URIs can be found in the [tobii eye tracker manager](https://connect.tobii.com/s/etm-downloads?). Once your eye tracker device is setup and connected, it should appear in the manager window. The URI (address) is displayed as below:
 
+<img src="https://github.com/dicelab-rhul/matbii/wiki/images/tobii-eyetracker-manager-uri-find.png" width="400" height="285">
+<img src="https://github.com/dicelab-rhul/matbii/wiki/images/tobii-eyetracker-manager-uri.png" width="400" height="285">
 
-
-
-
-TODO take some screen shots!
+-----------------------
 
 ## Eye tracker API
 
-Like all devices eye trackers are encapsulated in `IOSensor`s. These allow an agent to observe events that come from an IO stream. 
+Like all devices eye trackers are encapsulated in `IOSensor`s, the `EyetrackerIOSensor` allows an agent to observe events that come from an IO stream. 
 
 TODO
 
